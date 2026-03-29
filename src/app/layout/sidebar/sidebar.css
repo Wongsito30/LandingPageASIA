@@ -1,0 +1,163 @@
+:host {
+  display: block;
+  height: 100%;
+  background-color: var(--color-primary);
+  color: white;
+  width: 250px;
+}
+
+.sidebar-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding-top: 20px;
+}
+
+.sidebar-header-container {
+  padding: 0 16px;
+  margin-bottom: 24px;
+}
+
+.simple-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.header-icon {
+  font-size: 40px;
+  width: 40px;
+  height: 40px;
+  color: white;
+}
+
+.title-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.title-box h2 {
+  margin: 0;
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  line-height: 1;
+  color: white;
+}
+
+.subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+}
+
+.header-divider {
+  border-top-color: rgba(255, 255, 255, 0.2);
+  margin-bottom: 10px;
+}
+
+mat-nav-list {
+  padding-top: 0;
+}
+
+/* Forzar color blanco en los items de la lista */
+::ng-deep .mat-mdc-list-item {
+  color: white !important;
+  border-radius: 0 !important;
+}
+
+/* Asegurar que el texto y los iconos internos sean blancos */
+::ng-deep .mat-mdc-list-item .mdc-list-item__primary-text {
+  color: white !important;
+}
+
+::ng-deep .mat-mdc-list-item .mat-icon {
+  color: white !important;
+}
+
+::ng-deep .mat-mdc-list-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menu-item-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.menu-label {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.arrow-icon {
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+  opacity: 0.7;
+}
+
+.active-link {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Estilos para el Acordeón (Submenú) */
+::ng-deep .sidebar-accordion .mat-expansion-panel {
+  background-color: transparent !important;
+  color: white !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+::ng-deep .sidebar-accordion .mat-expansion-panel-header {
+  padding: 0 16px;
+}
+
+::ng-deep .sidebar-accordion .mat-expansion-panel-header-title {
+  color: white !important;
+  margin-right: 0;
+}
+
+::ng-deep .sidebar-accordion .mat-expansion-indicator::after,
+::ng-deep .sidebar-accordion .mat-expansion-indicator,
+::ng-deep .sidebar-accordion .mat-expansion-indicator svg {
+  color: white !important;
+  border-color: white !important;
+  fill: white !important;
+}
+
+::ng-deep .sidebar-accordion .mat-expansion-panel-body {
+  padding: 0 !important;
+}
+
+.submenu-list {
+  background-color: #13bcff21;
+}
+
+.submenu-item {
+  padding-left: 10px;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 16px 24px 24px;
+  background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: center; /* Centrar el contenido */
+  align-items: center;
+  width: 100%;
+}
+
+.version-text {
+  font-size: 1rem; /* Hacerlo más grandecito (antes 0.75rem) */
+  color: rgba(255, 255, 255, 0.6); /* Un poco más visible */
+  font-family: monospace;
+  font-weight: bold; /* Darle más peso */
+  letter-spacing: 1px;
+}

@@ -1,0 +1,39 @@
+<div class="sidebar-container">
+  <div class="sidebar-header-container">
+    <div class="simple-header">
+      <img class="header-icon" src="favicon.svg" alt="Icono de la aplicación">
+      <div class="title-box">
+        <h2>{{ appConstants.SYSTEM_NAME }}</h2>
+        <span class="subtitle">{{ appConstants.SYSTEM_SUBTITLE }}</span>
+      </div>
+    </div>
+  </div>
+
+  <mat-divider class="header-divider"></mat-divider>
+
+  <mat-nav-list>
+    <ng-container *ngFor="let item of menuItems">
+      <!-- Item simple sin hijos que se marca activo normalmente -->
+      <a
+        *ngIf="!item.children && item.label !== 'Monitor Holder'"
+        mat-list-item
+        [routerLink]="item.route"
+        routerLinkActive="active-link"
+      >
+        <div class="menu-item-content">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <mat-icon *ngIf="item.icon" class="menu-icon">{{ item.icon }}</mat-icon>
+            <span class="menu-label">{{ item.label }}</span>
+          </div>
+          <mat-icon class="arrow-icon">chevron_right</mat-icon>
+        </div>
+      </a>
+    </ng-container>
+  </mat-nav-list>
+
+  <div class="sidebar-footer">
+    <div class="footer-content">
+      <span class="version-text">{{ appConstants.VERSION }}</span>
+    </div>
+  </div>
+</div>

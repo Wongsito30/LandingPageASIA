@@ -1,1 +1,76 @@
-/* You can add global styles to this file, and also import other style files */
+@import "@fontsource/roboto/300.css";
+@import "@fontsource/roboto/400.css";
+@import "@fontsource/roboto/500.css";
+@import "material-icons/iconfont/material-icons.css";
+
+:root {
+  --color-primary: #0D3D25;
+  --color-secondary: #6c757d;
+  --color-accent: #6610f2;
+  --color-success: #198754;
+  --color-warning: #ffc107;
+  --color-danger: #dc3545;
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f5f6f8;
+
+
+  --space-xxs: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+
+  --padding-xxs: var(--space-xxs);
+  --padding-xs: var(--space-xs);
+  --padding-sm: var(--space-sm);
+  --padding-md: var(--space-md);
+  --padding-lg: var(--space-lg);
+  --padding-xl: var(--space-xl);
+  --padding-xxl: var(--space-xxl);
+
+  --margin-xxs: var(--space-xxs);
+  --margin-xs: var(--space-xs);
+  --margin-sm: var(--space-sm);
+  --margin-md: var(--space-md);
+  --margin-lg: var(--space-lg);
+  --margin-xl: var(--space-xl);
+  --margin-xxl: var(--space-xxl);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-round: 9999px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+button{
+  border-radius: var(--radius-lg) !important;
+}
+
+/* Fix SweetAlert2 z-index to appear above Angular Material Dialogs */
+.swal2-container{
+  z-index: 2147483647 !important;
+}
+.swal2-popup{
+  z-index: 2147483647 !important;
+}
+
+.content-wrapper {
+  padding: 0 !important;
+}
+.master-container {
+  padding: var(--padding-xl) 0px !important;
+}

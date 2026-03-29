@@ -1,0 +1,24 @@
+<mat-sidenav-container class="sidenav-container">
+  <mat-sidenav mode="side" opened class="sidenav">
+    <app-sidebar></app-sidebar>
+  </mat-sidenav>
+  <mat-sidenav-content class="main-content">
+    <mat-toolbar class="app-header">
+      <div class="header-content">
+        <!-- Page Title / Breadcrumb Placeholder -->
+        <div class="header-title">
+          <h1>{{ pageTitle }}</h1>
+          <span class="header-subtitle" *ngIf="pageSubtitle">{{ pageSubtitle }}</span>
+        </div>
+
+        <span class="spacer"></span>
+      </div>
+    </mat-toolbar>
+
+    <div class="page-content">
+      <div class="content-wrapper">
+        <router-outlet></router-outlet>
+      </div>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>
